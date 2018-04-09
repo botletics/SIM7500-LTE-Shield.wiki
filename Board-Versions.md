@@ -1,0 +1,16 @@
+## Module Variants
+An important thing to know when buying the LTE CAT-M/NB-IoT shield is which one to choose! There are two versions of the SIM7500:
+
+- [SIM7500A](http://simcomm2m.com/En/module/detail.aspx?id=147)
+- [SIM7500E](http://simcomm2m.com/En/module/detail.aspx?id=161)
+
+Generally speaking the suffix denotes the region. For example, "A" for "American" and "E" for "European". However, in order to really understand where else these modules will operate it is necessary to check the LTE "bands" of operation for each version. Below is a list of which bands each version supports:
+
+- SIM7500A: Tri-Band FDD-LTE (**B2/B4/B17**) and Dual-Band UMTS/HSDPA/HSPA+ (**B2/B5**)
+- SIM7500E: FDD-LTE (**B1/B3/B7/B8/B20**) and WCDMA/HSPA+ (**B1/B8**). Also supports GSM/GPRS/EDGE (900/1800 MHz)
+
+The important things to note here are the LTE bands, 3G bands, and 2G/2.5G support on the SIM7500E version. In order to tell which version will work in your area look up the cellular bands in your country with [this handy frequency checker](https://www.frequencycheck.com/countries). For example, the LTE bands used in the United States are shown below:
+
+[[https://github.com/botletics/SIM7500-LTE-Shield/blob/master/Media/LTE%20Bands.JPG]]
+
+Now what you want to do is make sure the module version you're using (7500A or 7500E) supports at least some of the LTE bands used in your area. LTE coverage is quite a universal thing so this is much easier to match up than the [SIM7000 LTE CAT-M/NB-IoT shield](https://github.com/botletics/SIM7000-LTE-Shield/wiki/Board-Versions). However, please note that if you are targeting a specific cell carrier (like AT&T or Verizon), you should first determine which bands they operate on in your country. In the frequency checker site you can click on the bands and get more info about them, including which carriers use which bands.
