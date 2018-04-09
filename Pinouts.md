@@ -13,7 +13,7 @@ The LTE Shield is powered by the 5V rail on the Arduino (or externally). This me
 - **3.3V** - 3.3V from the Arduino's regulator. Use this just as you would on the Arduino!
 - **5V** - This 5V is the Arduino's 5V rail and is the logic voltage for the I2C and level shifting. Note that by default this does **NOT** power the shield! To power the shield you need to attach a micro USB adapter. However, there is a provision to use the 5V instead of a micro USB by bridging the solder jumper next to the 5V pin:
 
-[[https://github.com/botletics/SIM7500-LTE-Shield/blob/master/Media/5V%20Power%20Jumper.PNG]]
+[[https://github.com/botletics/SIM7500-LTE-Shield/blob/master/Media/5V%20Power%20Jumper.jpg]]
 
 **NOTE**: This feature is not really recommended, especially for heavy-use applications (transmitting lots of data) because the current can spike significantly! If you choose to experiment with this mode please power the Arduino from the barrel jack instead of via USB since this can handle more current than the USB (5V/1A using barrel jack vs 5V/500mA USB limit). However, the Arduino requires 7-12V on the barrel jack so please make sure your supply is adequate.
 
