@@ -14,3 +14,8 @@ The important things to note here are the LTE bands, 3G bands, and 2G/2.5G suppo
 [[https://github.com/botletics/SIM7500-LTE-Shield/blob/master/Media/LTE%20Bands.JPG]]
 
 Now what you want to do is make sure the module version you're using (7500A or 7500E) supports at least some of the LTE bands used in your area. LTE coverage is quite a universal thing so this is much easier to match up than the [SIM7000 LTE CAT-M/NB-IoT shield](https://github.com/botletics/SIM7000-LTE-Shield/wiki/Board-Versions). However, please note that if you are targeting a specific cell carrier (like AT&T or Verizon), you should first determine which bands they operate on in your country. In the frequency checker site you can click on the bands and get more info about them, including which carriers use which bands.
+
+## Additional Notes
+You can order any of the above versions [on my website](https://www.botletics.com/products/sim7500-shield).
+
+NOTE: This tutorial is meant to be supplementary information only and I leave it up to you to make the final decision on which version to order. I am not liable for any operation failure resulting in selecting an incorrect module and you are fully responsible for researching if this module will work for you! That being said, I do offer prompt technical support and try my best to resolve any issues.
