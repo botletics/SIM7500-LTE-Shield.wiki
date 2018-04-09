@@ -7,4 +7,6 @@ To use the shield with Arduino, simply solder the headers onto the board, plug i
 
 You can [order the shield on my website](https://www.botletics.com/products/sim7500-shield)
 
-[[]]
+All PCB design files and hardware are released under the [Creative Commons Attribution Share Alike 4.0 license](https://choosealicense.com/licenses/cc-by-sa-4.0/).
+
+All other software is released under the [GNU General Public License v3.0](https://choosealicense.com/licenses/gpl-3.0/).
