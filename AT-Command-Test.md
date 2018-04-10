@@ -14,7 +14,7 @@ When using this sketch make sure the line "fona.begin(115200);" in setup() has t
 - Next type "AT+CPSI?" to see the network you're connected to. It should be either LTE CAT-M1 or LTE CAT-NB! If it's connected to either of these, you're good to go!
 - Have fun playing around with the AT commands! For detailed descriptions on each AT command, view the [AT command manual](https://github.com/botletics/SIM7500-LTE-Shield/blob/master/SIM7500%20Documentation/Technical%20Documents/SIM7500_SIM7600%20Series_AT%20Command%20Manual_V1.05.pdf). If it makes things any easier, AT commands are not case sensitive!
 
-When you type the commands it should look something like this:
+When you type the commands it should look something like this (it should say SIM7500 of course, this is just an example):
 
 [[https://github.com/botletics/NB-IoT-Shield/blob/master/Media/AT%20Command%20Test.PNG]]
 
