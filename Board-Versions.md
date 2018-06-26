@@ -3,6 +3,8 @@ An important thing to know when buying the LTE CAT-M/NB-IoT shield is which one 
 
 - [SIM7500A](http://simcomm2m.com/En/module/detail.aspx?id=147)
 - [SIM7500E](http://simcomm2m.com/En/module/detail.aspx?id=161)
+- [SIM7000JC](http://simcomm2m.com/En/module/detail.aspx?id=197)
+- [SIM7500JE](http://simcomm2m.com/en/module/detail.aspx?id=148)
 
 Generally speaking the suffix denotes the region. For example, "A" for "American" and "E" for "European". However, in order to really understand where else these modules will operate it is necessary to check the LTE "bands" of operation for each version. Below is a list of which bands each version supports:
 
