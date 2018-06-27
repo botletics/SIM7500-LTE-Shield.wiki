@@ -15,7 +15,7 @@ Generally speaking the suffix denotes the region. For example, "A" for "American
 - SIM7500SA: FDD-LTE (**B1/B3/B5/B7/B8/B28**) and Dual-Band WCDMA/HSDPA/HSPA+ (**B1/B5**)
 - SIM7500JC: LTE-FDD (**B1/B18/B19/B26**)
 
-The important things to note here are the LTE bands, 3G bands, and 2G/2.5G support on the SIM7500E version. In order to tell which version will work in your area look up the cellular bands in your country with [this handy frequency checker](https://www.frequencycheck.com/countries). For example, the LTE bands used in the United States are shown below:
+The important things to note here are the LTE bands, 3G bands, and 2G/2.5G support on the SIM7500E version. If you're in Australia, you're better off just using the SIM7500SA and if you're in Japan just get the SIM7500JC. For other countries it's best to look up the cellular bands in your country with [this handy frequency checker](https://www.frequencycheck.com/countries). For example, the LTE bands used in the United States are shown below:
 
 [[https://github.com/botletics/SIM7500-LTE-Shield/blob/master/Media/LTE%20Bands.JPG]]
 
