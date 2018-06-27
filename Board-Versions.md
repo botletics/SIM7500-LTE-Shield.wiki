@@ -5,7 +5,7 @@ An important thing to know when buying the LTE CAT-M/NB-IoT shield is which one 
 - [SIM7500E](http://simcomm2m.com/En/module/detail.aspx?id=161)
 - [SIM7500V](https://opendevelopment.verizonwireless.com/design-and-build/approved-modules/module/6073)
 - [SIM7500SA](http://simcomm2m.com/En/module/detail.aspx?id=163)
-- [SIM7000JC](http://simcomm2m.com/En/module/detail.aspx?id=197)
+- [SIM7500JC](http://simcomm2m.com/En/module/detail.aspx?id=197)
 - [SIM7500JE](http://simcomm2m.com/en/module/detail.aspx?id=148)
 
 Generally speaking the suffix denotes the region. For example, "A" for "American" and "E" for "European". The "V" indicates Verizon certification in the US, "SA" is for Australia specifically, the "JC" version has been fully approved by Japan's JDDI carrier, and the "JE" version is for SoftBank & Docomo in Japan. Now in order to really understand where these modules will operate it is necessary to check the LTE "bands" of operation for each version. Below is a list of which bands each version supports:
