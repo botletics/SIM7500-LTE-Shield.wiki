@@ -33,7 +33,7 @@ Note that if you are using hardware serial (like if you are externally wiring th
 
 - To enable GPRS (2G data connection), enter "G" to enable GPRS. This also sets the APN and is crucial for getting your device connected to the web! If you see "ERROR" try turning GPRS off by using "g" then try again. For 4G data you shouldn't need this, and you can proceed with testing the next command.
 
-[[https://github.com/botletics/SIM7500-LTE-Shield/blob/master/Media/SIM7500%20Enable%20Data%20Connection.PNG]
+[[https://github.com/botletics/SIM7500-LTE-Shield/blob/master/Media/SIM7500%20Enable%20Data%20Connection.PNG]]
 
 - Now let's test sending dummy data to [dweet.io](http://dweet.io/), a free cloud API by entering "3" in the serial monitor. You should see it run through some AT commands and receive the server response with 200 success code.
 
