@@ -10,7 +10,7 @@ By default the SIM7500 runs at 115200 baud but this is too fast for software ser
 
 [[https://github.com/botletics/SIM7500-LTE-Shield/blob/master/Media/Arduino%20Initialization%20Serial%20Monitor.PNG]]
 
-Please note that the first time you upload the Arduino sketch to your board, you might see the "--> AT" commands scrolling seemingly indefinitely. This is because the module hasn't yet turned on (it takes about 15s for the SIM7500 to power up) and all you need to do is wait for the module to power up (the green LED), then press the Arduino's reset button and it should find the module right away. And that's it! You should then see the IMEI number and then following that will be a giant list of command options to try out!
+Please note that the first time you upload the Arduino sketch to your board, you might see the "---> AT" commands scrolling seemingly indefinitely. This is because the module hasn't yet turned on (it takes about 15s for the SIM7500 to power up) and all you need to do is wait for the module to power up (the green LED), then press the Arduino's reset button and it should find the module right away. And that's it! You should then see the IMEI number and then following that will be a giant list of command options to try out!
 
 Note that if you are using hardware serial (like if you are externally wiring the SIM7500 board to another board) you most likely won't have to deal with the baud rate reset issue since you can simply use the default 115200. However, it's good just to be aware of this!
 
