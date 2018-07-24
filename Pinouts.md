@@ -72,6 +72,11 @@ There are two LEDs on the shield for indicating the power and network status of 
 
 - **Network Status** - This blue LED indicates the cellular network connection status. Per the [SIM7500 Hardware Design Document](https://github.com/botletics/SIM7500-LTE-Shield/blob/master/SIM7500%20Documentation/Technical%20Documents/SIM7500%20Hardware%20Design.pdf), the LED being always on indicates searching for a network or call connect, 200ms ON/200ms OFF indicates data transmit (registered to 4G), 800ms ON/800ms OFF indicates registered to 2G/3G, and completely OFF indicates the module is in power-off or sleep mode.
 
+
+Here's how it looks when both LED's are on:
+
+[[https://github.com/botletics/SIM7500-LTE-Shield/blob/master/Media/SIM7500%20Shield%20USB%20Attached%20Module%20On.jpg]]
+
 ## Voice & Audio
 A cool feature of this shield is that it has voice support so you can call a friend (or your own phone if you don't have any) from your Arduino! On the board there is a four-pin header split up into two sections: two pins for the microphone and two pins for the speaker.
 
