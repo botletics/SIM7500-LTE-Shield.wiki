@@ -11,13 +11,11 @@ The complete setup needed to get this shield to work properly should look someth
 The LTE Shield is powered by the 5V rail on the Arduino (or externally). This means that as long as your Arduino has adequate power the shield will be happy as well! However, if you don't plan on plugging the shield into an Arduino board you can use it as a standalone module (i.e., if you are using an Arduino Micro or other board that isn't in the Arduino Uno form factor) by connecting the 5V power rail and GND to the microcontroller, and connecting the appropriate logic pins explained in the next section (namely, TX and RX pins).
 - **GND** - Common ground for all logic and power
 - **3.3V** - 3.3V from the Arduino's regulator. Use this just as you would on the Arduino!
-- **5V** - This 5V is the Arduino's 5V rail and is the logic voltage for the I2C and level shifting. Note that by default this does **NOT** power the shield! To power the shield you need to attach a micro USB adapter. However, there is a provision to use the 5V instead of a micro USB by bridging the solder jumper next to the 5V pin:
-
-[[https://github.com/botletics/SIM7500-LTE-Shield/blob/master/Media/5V%20Power%20Jumper.jpg]]
+- **5V** - This 5V is the Arduino's 5V rail and is the logic voltage for the I2C and level shifting. Note that by default this does **NOT** power the shield! To power the shield you need to attach a micro USB cable.
 
 **NOTE**: This feature is not really recommended, especially for heavy-use applications (transmitting lots of data) because the current can spike significantly! If you choose to experiment with this mode please power the Arduino from the barrel jack instead of via USB since this can handle more current than the USB (5V/1A using barrel jack vs 5V/500mA USB limit). However, the Arduino requires 7-12V on the barrel jack so please make sure your supply is adequate.
 
-- **VIN** - This pin is simply connected to the VIN pin on the Arduino. You can power the Arduino as you normally would with 7-12V on this pin.
+- **VIN** - This pin is simply connected to the VIN pin on the Arduino. You can power the Arduino as you normally would with 7-12V on this pin but this will *NOT* power the shield.
 
 Here's a picture of what the setup might look like powering the Arduino and LTE shield via separate USB cables:
 
@@ -49,7 +47,10 @@ Software serial is used in place of hardware serial for cases in which there is 
 If you are using hardware serial you will need to wire up TX and RX of the hardware serial port on the microcontroller to the RX/TX pins on the shield (D10/D11). On Arduino Leonardo the hardware serial port is pins 0 and 1 and therefore you will have to wire up the shield externally. Also, if the microcontroller has multiple hardware serial ports, please keep them straight! For example, using the Arduino Leonardo "Serial" is reserved for the USB interface (serial monitor) whereas you should use "Serial1" for the actual communication with the shield. So use "Serial" to print out your debug messages but use "Serial1" for executing AT commands, etc.
 
 ## Connectors
-- **Debug Micro USB** - This micro USB connector is for communication and debugging for the SIM7500 module.
+- **Micro USB** - This micro USB connector is for both powering the shield and communicating with the SIM7500 module. When powered is supplied to this connected, a green LED lights up:
+
+[[https://github.com/botletics/SIM7500-LTE-Shield/blob/master/Media/SIM7500%20Shield%20USB%20Attached.jpg]]
+
 - **Power Supply Connector** - The other micro USB connector is for powering the shield. Connect this to a dedicated USB power supply for optimal results as cellular data can draw quite a bit of current!
 - **SIM Card Holder** - This SIM card holder accepts micro SIM cards only! Most SIM cards come in a standard SIM size but also allow you to break out a smaller size. Break out the intermediate size (you should still have a "nano" size inside the "micro" one you're using). Insert the SIM card into the holder as shown below while the Arduino is off, trying not to touch the metal connections with your fingers!
 
