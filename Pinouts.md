@@ -47,7 +47,7 @@ Software serial is used in place of hardware serial for cases in which there is 
 If you are using hardware serial you will need to wire up TX and RX of the hardware serial port on the microcontroller to the RX/TX pins on the shield (D10/D11). On Arduino Leonardo the hardware serial port is pins 0 and 1 and therefore you will have to wire up the shield externally. Also, if the microcontroller has multiple hardware serial ports, please keep them straight! For example, using the Arduino Leonardo "Serial" is reserved for the USB interface (serial monitor) whereas you should use "Serial1" for the actual communication with the shield. So use "Serial" to print out your debug messages but use "Serial1" for executing AT commands, etc.
 
 ## Connectors
-- **Micro USB** - This micro USB connector is for both powering the shield and communicating with the SIM7500 module. Connect this to a dedicated USB power supply for optimal results as cellular data can draw quite a bit of current! When powered is supplied to this connected, a green LED lights up:
+- **Micro USB** - This micro USB connector is for both powering the shield and communicating with the SIM7500 module. When powered is supplied to this connected, a green LED lights up:
 
 [[https://github.com/botletics/SIM7500-LTE-Shield/blob/master/Media/SIM7500%20Shield%20USB%20Attached.jpg]]
 
