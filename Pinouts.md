@@ -5,7 +5,7 @@ This shield can simply connect to an Arduino's (host board) pins to allow it to 
 
 The complete setup needed to get this shield to work properly should look something like the picture below, with a SIM card and antenna connected:
 
-[[]]
+[[https://github.com/botletics/SIM7500-LTE-Shield/blob/master/Media/Complete%20Setup%20Module%20On.jpg]]
 
 ## Power Pins
 The LTE Shield is powered by the 5V rail on the Arduino (or externally). This means that as long as your Arduino has adequate power the shield will be happy as well! However, if you don't plan on plugging the shield into an Arduino board you can use it as a standalone module (i.e., if you are using an Arduino Micro or other board that isn't in the Arduino Uno form factor) by connecting the 5V power rail and GND to the microcontroller, and connecting the appropriate logic pins explained in the next section (namely, TX and RX pins).
@@ -16,10 +16,6 @@ The LTE Shield is powered by the 5V rail on the Arduino (or externally). This me
 **NOTE**: This feature is not really recommended, especially for heavy-use applications (transmitting lots of data) because the current can spike significantly! If you choose to experiment with this mode please power the Arduino from the barrel jack instead of via USB since this can handle more current than the USB (5V/1A using barrel jack vs 5V/500mA USB limit). However, the Arduino requires 7-12V on the barrel jack so please make sure your supply is adequate.
 
 - **VIN** - This pin is simply connected to the VIN pin on the Arduino. You can power the Arduino as you normally would with 7-12V on this pin but this will *NOT* power the shield.
-
-Here's a picture of what the setup might look like powering the Arduino and LTE shield via separate USB cables:
-
-[[]]
 
 ## Logic Voltage Selection
 ### 3.3V Arduino Form-Factor Boards
