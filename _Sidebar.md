@@ -20,6 +20,8 @@
 
 [[SMS Messages]]
 
+[[SIM7500 AWS Tutorial]]
+
 [[ArduCAM FTP Image Transfer Tutorial]]
 
 [[AT Command Test]]
