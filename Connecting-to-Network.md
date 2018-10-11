@@ -15,3 +15,6 @@ So that's enough debugging and checking if you're connected. Now if you're NOT c
 * Once you get a list of networks you can try to manually connect to one of them using a command like **AT+COPS=1,2,"310410",7** (Change the six-digit network code with the one you see above)
 
 If you try the things above you should be able to get it connected to a network!
+
+## Notes
+* There seems to be a slight issue when using certain SIM cards. For example, while using an AT&T SIM card the AT+CNMP command will not switch to LTE and will automatically be set to WCDMA (3G). When manually switched to LTE (mode 38) the module either won't accept the command or it will accept it but revert later. SIMCom has noted: "The mode apparently cannot be changed with AT&T SIM. My AT&T SIM powers up with 39, not 19. The module will accept the CNMP command and the mode can be changed, but the module will revert to 39 after reset. However, it does work with Verizon SIM (the module will work on Verizon). I tried 2, 38 and 39 with Verizon SIM. The module will remember the mode that was set and come up in the correct mode after reset. From what I see, the issue is SIM card related."
